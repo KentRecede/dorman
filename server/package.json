@@ -1,0 +1,25 @@
+{
+  "name": "dorm-manager-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API for the dormitory tenant and payment manager (Express + Firebase Admin SDK)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
+    "helmet": "^9.0.0",
+    "zod": "^4.6.7"
+  }
+}

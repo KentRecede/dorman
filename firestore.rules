@@ -1,0 +1,13 @@
+rules_version = '2';
+
+// Lock the database against direct access from browsers and phones.
+// The Node server uses the Firebase Admin SDK, which is not affected by these
+// rules, so the app keeps working while nobody can read or write your data
+// without going through the server (and its sign-in check).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
